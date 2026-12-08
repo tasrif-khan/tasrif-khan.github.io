@@ -6,13 +6,16 @@
 <title>Privacy Policy - SporkBots</title>
 <meta name="description" content="Privacy policies for SporkMP3 and SporkAlerts: what the bots save, why, and how to delete it. No message reading, no analytics, no third parties.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍴</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dual">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="sporkmp3.html">SporkMP3</a>
@@ -24,16 +27,17 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap narrow legal">
 
   <h1>Privacy Policy</h1>
   <p class="lead">What we save, why we save it, and what we don't touch.</p>
-  <p class="muted small">Last updated: April 26, 2026</p>
+  <span class="date">📅 Last updated: April 26, 2026</span>
 
-  <div class="jump">Jump to: <a href="#mp3">SporkMP3 privacy</a> <a href="#alerts">SporkAlerts privacy</a></div>
+  <div class="jump"><a class="btn mp3" href="#mp3">SporkMP3 privacy</a><a class="btn alerts" href="#alerts">SporkAlerts privacy</a></div>
 
   <!-- ================= SPORKMP3 ================= -->
-  <h2 id="mp3">SporkMP3 privacy</h2>
+  <div class="mp3-part">
+  <div class="section-title"><img class="sticker" src="sporkmp3girl.png" alt=""><h2 id="mp3">SporkMP3 privacy</h2></div>
 
   <h3>1. What we save</h3>
   <p><strong>About your server:</strong></p>
@@ -95,10 +99,12 @@
   <h3>9. Contact</h3>
   <p>For privacy questions or data requests, reach us in the <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">SporkMP3 support server</a>.</p>
 
-  <hr>
+</div>
+
 
   <!-- ================= SPORKALERTS ================= -->
-  <h2 id="alerts">SporkAlerts privacy</h2>
+  <div class="alerts-part">
+  <div class="section-title"><img class="sticker" src="sporkalertsgirl.png" alt=""><h2 id="alerts">SporkAlerts privacy</h2></div>
 
   <h3>1. What we save</h3>
   <p>SporkAlerts only saves what it needs to post your scheduled messages.</p>
@@ -170,12 +176,13 @@
   <h3>10. Contact</h3>
   <p>For privacy questions, data requests, or concerns, reach us in the <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a> or through the bot's Discord Developer Portal listing.</p>
 
+</div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html">Terms</a></span>
+    <nav><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>
 

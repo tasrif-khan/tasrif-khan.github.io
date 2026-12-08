@@ -9,13 +9,16 @@
 <meta property="og:description" content="SporkMP3 plays your audio files at full quality. SporkAlerts posts scheduled messages. Both free.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍴</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
       <a href="sporkmp3.html">SporkMP3</a>
@@ -29,64 +32,71 @@
 
 <main class="wrap">
 
-  <h1>We make free Discord bots.</h1>
-  <p class="lead">Right now there are two. <strong>SporkMP3</strong> plays your audio files in voice chat, and <strong>SporkAlerts</strong> posts messages on a schedule. Both are completely free.</p>
-  <p class="muted">Made with ❤️ by @guntware</p>
-
-  <div class="btns">
-    <a class="btn mp3" href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add SporkMP3</a>
-    <a class="btn alerts" href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add SporkAlerts</a>
-    <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Join our Discord</a>
-  </div>
-
-  <div class="discord" role="img" aria-label="Example Discord chat: SporkAlerts posts a raid reminder, then SporkMP3 plays a song someone asked for">
-    <div class="bar"><span>#</span>general</div>
-    <div class="msgs">
-      <div class="msg">
-        <div class="av"><img src="sporkalertsgirl.png" alt=""></div>
-        <div>
-          <span class="name">SporkAlerts</span><span class="tagapp">APP</span><span class="time">Today at 7:30 PM</span>
-          <div><span class="ping">@Raiders</span> heads up!</div>
-          <div class="embed">
-            <b>⚔️ Raid night starts in 30 minutes</b>
-            <span class="sub">Grab your stuff and hop in voice. This posts every Friday on its own.</span>
-          </div>
-        </div>
-      </div>
-      <div class="msg">
-        <div class="av">🧑</div>
-        <div>
-          <span class="name">spork_enjoyer</span><span class="time">Today at 7:31 PM</span>
-          <div>queue up the hype playlist 🔥</div>
-        </div>
-      </div>
-      <div class="msg">
-        <div class="av"><img src="sporkmp3girl.png" alt=""></div>
-        <div>
-          <span class="name">SporkMP3</span><span class="tagapp">APP</span><span class="time">Today at 7:31 PM</span>
-          <div class="embed orange">
-            <b>▶ Now Playing: pre_raid_hype.flac</b>
-            <div class="prog">1:42 <div><i></i></div> 4:05</div>
-            <span class="sub">Requested by spork_enjoyer · 256kbps · 1 of 4 in queue</span>
-            <div class="ctrls"><span>⏮</span><span class="on">⏸</span><span>⏭</span><span>⇄</span></div>
-          </div>
-        </div>
+  <section class="hero">
+    <div>
+      <span class="made-by">Made with ❤️ by @guntware</span>
+      <h1 style="margin-top:18px;">We make <span class="mark">free</span> Discord bots.</h1>
+      <p class="lead">Right now there are two. <strong>SporkMP3</strong> plays your audio files in voice chat, and <strong>SporkAlerts</strong> posts messages on a schedule. Both are completely free.</p>
+      <div class="btns">
+        <a class="btn mp3" href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add SporkMP3</a>
+        <a class="btn alerts" href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add SporkAlerts</a>
+        <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Join our Discord</a>
       </div>
     </div>
-  </div>
-  <p class="small muted">Used in 3,500+ servers.</p>
 
-  <h2>The bots</h2>
-
-  <div class="bot">
-    <img src="sporkmp3girl.png" alt="SporkMP3 avatar">
     <div>
-      <h3>SporkMP3</h3>
+      <div class="discord" role="img" aria-label="Example Discord chat: SporkAlerts posts a raid reminder, then SporkMP3 plays a song someone asked for">
+        <div class="bar"><span>#</span>general</div>
+        <div class="msgs">
+          <div class="msg">
+            <div class="av"><img src="sporkalertsgirl.png" alt=""></div>
+            <div>
+              <span class="name">SporkAlerts</span><span class="tagapp">APP</span><span class="time">Today at 7:30 PM</span>
+              <div><span class="ping">@Raiders</span> heads up!</div>
+              <div class="embed">
+                <b>⚔️ Raid night starts in 30 minutes</b>
+                <span class="sub">Grab your stuff and hop in voice. This posts every Friday on its own.</span>
+              </div>
+            </div>
+          </div>
+          <div class="msg">
+            <div class="av">🧑</div>
+            <div>
+              <span class="name">spork_enjoyer</span><span class="time">Today at 7:31 PM</span>
+              <div>queue up the hype playlist 🔥</div>
+            </div>
+          </div>
+          <div class="msg">
+            <div class="av"><img src="sporkmp3girl.png" alt=""></div>
+            <div>
+              <span class="name">SporkMP3</span><span class="tagapp">APP</span><span class="time">Today at 7:31 PM</span>
+              <div class="embed orange">
+                <b>▶ Now Playing: pre_raid_hype.flac</b>
+                <div class="prog">1:42 <div><i></i></div> 4:05</div>
+                <span class="sub">Requested by spork_enjoyer · 256kbps · 1 of 4 in queue</span>
+                <div class="ctrls"><span>⏮</span><span class="on">⏸</span><span>⏭</span><span>⇄</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="servers">Used in <b>3,500+</b> servers</p>
+    </div>
+  </section>
+
+  <h2>Meet the bots</h2>
+  <div class="grid two">
+
+    <div class="card bot-card mp3">
+      <div class="head">
+        <img class="sticker" src="sporkmp3girl.png" alt="SporkMP3 avatar">
+        <div><h3>SporkMP3</h3><span>Plays your music</span></div>
+      </div>
       <p>Plays your own audio files in voice chat, at the same quality you uploaded them. Good for music, sound clips, or anything you want to share with friends.</p>
       <ul>
         <li>Works with MP3, FLAC, WAV and more</li>
         <li>Skip, jump to a time, loop, shuffle, change speed</li>
-        <li>Save sounds to your server so you can play them again anytime</li>
+        <li>Save sounds to your server and play them anytime</li>
         <li>Pick who can use it with roles and a blacklist</li>
       </ul>
       <div class="btns">
@@ -94,12 +104,12 @@
         <a class="btn plain" href="sporkmp3.html">More info</a>
       </div>
     </div>
-  </div>
 
-  <div class="bot">
-    <img src="sporkalertsgirl.png" alt="SporkAlerts avatar">
-    <div>
-      <h3>SporkAlerts</h3>
+    <div class="card bot-card alerts">
+      <div class="head">
+        <img class="sticker" src="sporkalertsgirl.png" alt="SporkAlerts avatar">
+        <div><h3>SporkAlerts</h3><span>Posts on a schedule</span></div>
+      </div>
       <p>Posts messages and reminders on a schedule, so you don't have to remember to.</p>
       <ul>
         <li>Repeat forever, or just a few times</li>
@@ -112,31 +122,53 @@
         <a class="btn plain" href="sporkalerts.html">More info</a>
       </div>
     </div>
+
   </div>
 
   <h2>A few things we care about</h2>
-  <ul>
-    <li><strong>It's all free.</strong> No premium plan, no "vote to unlock," nothing locked away.</li>
-    <li><strong>The bots can't read your messages.</strong> They don't use Discord's privileged intents, so they can't see your chats, member list, or who's online. They only see what you give them.</li>
-    <li><strong>We actually keep them updated.</strong> We use these bots ourselves. If you report a bug or ask for a feature in our Discord, someone will read it.</li>
-  </ul>
+  <div class="grid three notes">
+    <div class="card">
+      <h3>It's all free</h3>
+      <p>No premium plan, no "vote to unlock," nothing locked away.</p>
+    </div>
+    <div class="card">
+      <h3>We can't read your messages</h3>
+      <p>The bots don't use Discord's privileged intents, so they can't see your chats, member list, or who's online. They only see what you give them.</p>
+    </div>
+    <div class="card">
+      <h3>We keep them updated</h3>
+      <p>We use these bots ourselves. If you report a bug or ask for a feature in our Discord, someone will read it.</p>
+    </div>
+  </div>
 
   <h2>Other projects</h2>
-  <ul>
-    <li><a href="https://quranmastery.org" target="_blank" rel="noopener">Quran Mastery</a>: online Quran, Tajweed and Arabic lessons. Built the website and an interactive Tajweed reader for students.</li>
-    <li><a href="https://nadaaburayyan.com" target="_blank" rel="noopener">nadaaburayyan.com</a>: personal site for Nada Abu Rayyan. Built the website.</li>
-  </ul>
+  <div class="grid two">
+    <a class="card link-card" href="https://quranmastery.org" target="_blank" rel="noopener">
+      <h3>Quran Mastery</h3>
+      <p>Online Quran, Tajweed and Arabic lessons. Built the website and an interactive Tajweed reader for students.</p>
+      <span class="go">quranmastery.org ↗</span>
+    </a>
+    <a class="card link-card" href="https://nadaaburayyan.com" target="_blank" rel="noopener">
+      <h3>Nada Abu Rayyan</h3>
+      <p>Personal website for Nada Abu Rayyan. Built the whole site.</p>
+      <span class="go">nadaaburayyan.com ↗</span>
+    </a>
+  </div>
 
-  <h2>Say hi</h2>
-  <p>Got a question, an idea, or found a bug? The easiest way to reach us is our <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Discord server</a>.</p>
-  <p>You can also check out the <a href="https://sporkmp3.net" target="_blank" rel="noopener">SporkMP3 website</a>, or read our <a href="terms.html">terms</a> and <a href="privacy.html">privacy policy</a>.</p>
+  <div class="band">
+    <div>
+      <h2>Say hi 👋</h2>
+      <p>Got a question, an idea, or found a bug? Come hang out in our Discord.<br>You can also check out the <a href="https://sporkmp3.net" target="_blank" rel="noopener">SporkMP3 website</a>.</p>
+    </div>
+    <a class="btn" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Join our Discord</a>
+  </div>
 
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></span>
+    <nav><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="guides.html">Guides</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
   </div>
 </footer>
 

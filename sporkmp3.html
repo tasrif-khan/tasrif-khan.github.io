@@ -9,13 +9,16 @@
 <meta property="og:description" content="Play your own audio files in Discord voice chat at full quality. Free.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="mp3">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="sporkmp3.html" aria-current="page">SporkMP3</a>
@@ -29,122 +32,154 @@
 
 <main class="wrap">
 
-  <img class="pfp" src="sporkmp3girl.png" alt="SporkMP3 avatar">
-  <h1>SporkMP3</h1>
-  <p class="lead">A free Discord bot that plays your own audio files in voice chat, at the same quality you uploaded them. You can also save sounds to your server so you don't have to upload them every time.</p>
-
-  <div class="btns">
-    <a class="btn mp3" href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add to server</a>
-    <a class="btn plain" href="guides.html#mp3">Read the guide</a>
-    <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
-  </div>
+  <section class="card bot-hero">
+    <img class="sticker big" src="sporkmp3girl.png" alt="SporkMP3 avatar">
+    <div>
+      <h1>SporkMP3</h1>
+      <p class="lead">A free Discord bot that plays your own audio files in voice chat, at the same quality you uploaded them. You can also save sounds to your server so you don't have to upload them every time.</p>
+      <div class="btns">
+        <a class="btn mp3" href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add to server</a>
+        <a class="btn plain" href="guides.html#mp3">Read the guide</a>
+        <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
+      </div>
+    </div>
+  </section>
 
   <h2>What it does</h2>
-  <ul>
-    <li><strong>Full quality.</strong> Your audio plays exactly how you uploaded it. No compression.</li>
-    <li><strong>Move around easily.</strong> Skip, go back, jump to a time, loop, and shuffle.</li>
-    <li><strong>Sound library.</strong> Save sounds to your server. They stay there until you delete them.</li>
-    <li><strong>You're in control.</strong> Limit it to certain roles, block people, and turn autoplay or auto-leave on or off.</li>
-  </ul>
+  <div class="grid two">
+    <div class="card feature"><span class="tag">🎧 Sound</span><h3>Full quality</h3><p>Your audio plays exactly how you uploaded it. No compression.</p></div>
+    <div class="card feature"><span class="tag">⏩ Controls</span><h3>Move around easily</h3><p>Skip, go back, jump to a time, loop, and shuffle.</p></div>
+    <div class="card feature"><span class="tag">📚 Library</span><h3>Save your sounds</h3><p>Save sounds to your server. They stay there until you delete them.</p></div>
+    <div class="card feature"><span class="tag">⚙️ Settings</span><h3>You're in control</h3><p>Limit it to certain roles, block people, and turn autoplay or auto-leave on or off.</p></div>
+  </div>
 
   <h2>Getting started</h2>
-  <ol>
-    <li>Add SporkMP3 to your server.</li>
-    <li>Join a voice channel.</li>
-    <li>Mention the bot (<code>@SporkMP3</code>) and attach an audio file.</li>
-    <li>That's it, it starts playing.</li>
-  </ol>
-  <p><strong>File types:</strong> MP3, WAV, OGG, FLAC, M4A, AAC, MP4, WEBM.</p>
-  <p>Each server gets <strong>850MB</strong> for its sound library, and the queue can hold up to <strong>500MB</strong> at a time. Use <code>/library</code> to see how much you've used.</p>
+  <div class="grid two" style="align-items:start;">
+    <ol class="steps">
+      <li>Add SporkMP3 to your server.</li>
+      <li>Join a voice channel.</li>
+      <li>Mention the bot (<code>@SporkMP3</code>) and attach an audio file.</li>
+      <li>That's it, it starts playing!</li>
+    </ol>
+    <div class="card">
+      <h3 style="margin-top:0;">File types it plays</h3>
+      <div class="pills"><span>MP3</span><span>WAV</span><span>OGG</span><span>FLAC</span><span>M4A</span><span>AAC</span><span>MP4</span><span>WEBM</span></div>
+      <p>Each server gets <strong>850MB</strong> for its sound library, and the queue can hold up to <strong>500MB</strong> at a time. Use <code>/library</code> to see how much you've used.</p>
+    </div>
+  </div>
 
   <h2>Commands</h2>
+  <div class="grid two" style="align-items:start;">
 
-  <h3>Playing</h3>
-  <table class="cmds">
-    <tr><td><code>/play</code></td><td>Start playing, or play a saved sound</td></tr>
-    <tr><td><code>/pause</code></td><td>Pause</td></tr>
-    <tr><td><code>/resume</code></td><td>Keep playing</td></tr>
-    <tr><td><code>/stop</code></td><td>Stop, but keep the queue</td></tr>
-    <tr><td><code>/skip</code></td><td>Next track</td></tr>
-    <tr><td><code>/previous</code></td><td>Go back one track</td></tr>
-    <tr><td><code>/volume 0–120</code></td><td>Change the volume</td></tr>
-    <tr><td><code>/speed 50–200</code></td><td>Change the speed</td></tr>
-  </table>
+    <div class="card table-card">
+      <h3>▶ Playing</h3>
+      <table class="cmds">
+        <tr><td><code>/play</code></td><td>Start playing, or play a saved sound</td></tr>
+        <tr><td><code>/pause</code></td><td>Pause</td></tr>
+        <tr><td><code>/resume</code></td><td>Keep playing</td></tr>
+        <tr><td><code>/stop</code></td><td>Stop, but keep the queue</td></tr>
+        <tr><td><code>/skip</code></td><td>Next track</td></tr>
+        <tr><td><code>/previous</code></td><td>Go back one track</td></tr>
+        <tr><td><code>/volume 0–120</code></td><td>Change the volume</td></tr>
+        <tr><td><code>/speed 50–200</code></td><td>Change the speed</td></tr>
+      </table>
+    </div>
 
-  <h3>Moving around in a track</h3>
-  <table class="cmds">
-    <tr><td><code>/forward &lt;sec&gt;</code></td><td>Skip ahead some seconds</td></tr>
-    <tr><td><code>/backward &lt;sec&gt;</code></td><td>Go back some seconds</td></tr>
-    <tr><td><code>/seek &lt;h&gt; &lt;m&gt; &lt;s&gt;</code></td><td>Jump to an exact time</td></tr>
-    <tr><td><code>/loop [times]</code></td><td>Repeat the current track</td></tr>
-  </table>
+    <div class="card table-card">
+      <h3>📋 Queue</h3>
+      <table class="cmds">
+        <tr><td><code>/queue</code></td><td>See what's coming up</td></tr>
+        <tr><td><code>/playing</code></td><td>See what's playing and how far in it is</td></tr>
+        <tr><td><code>/shuffle</code></td><td>Mix up the upcoming tracks</td></tr>
+        <tr><td><code>/seekqueue &lt;pos&gt;</code></td><td>Jump to a spot in the queue</td></tr>
+        <tr><td><code>/remove &lt;pos&gt;</code></td><td>Take a track out of the queue</td></tr>
+        <tr><td><code>/clear</code></td><td>Empty the whole queue</td></tr>
+        <tr><td><code>/disconnect</code></td><td>Leave voice and empty the queue</td></tr>
+      </table>
+    </div>
 
-  <h3>Queue</h3>
-  <table class="cmds">
-    <tr><td><code>/queue</code></td><td>See what's coming up</td></tr>
-    <tr><td><code>/playing</code></td><td>See what's playing and how far in it is</td></tr>
-    <tr><td><code>/shuffle</code></td><td>Mix up the upcoming tracks</td></tr>
-    <tr><td><code>/seekqueue &lt;pos&gt;</code></td><td>Jump to a spot in the queue</td></tr>
-    <tr><td><code>/remove &lt;pos&gt;</code></td><td>Take a track out of the queue</td></tr>
-    <tr><td><code>/clear</code></td><td>Empty the whole queue</td></tr>
-    <tr><td><code>/disconnect</code></td><td>Leave voice and empty the queue</td></tr>
-  </table>
+    <div class="card table-card">
+      <h3>⏩ Moving around in a track</h3>
+      <table class="cmds">
+        <tr><td><code>/forward &lt;sec&gt;</code></td><td>Skip ahead some seconds</td></tr>
+        <tr><td><code>/backward &lt;sec&gt;</code></td><td>Go back some seconds</td></tr>
+        <tr><td><code>/seek &lt;h&gt; &lt;m&gt; &lt;s&gt;</code></td><td>Jump to an exact time</td></tr>
+        <tr><td><code>/loop [times]</code></td><td>Repeat the current track</td></tr>
+      </table>
+    </div>
 
-  <h3>Sound library</h3>
-  <table class="cmds">
-    <tr><td><code>/upload &lt;name&gt;</code></td><td>Save a sound</td></tr>
-    <tr><td><code>/library</code></td><td>See saved sounds and storage used</td></tr>
-    <tr><td><code>/play &lt;name&gt;</code></td><td>Play a saved sound</td></tr>
-    <tr><td><code>/remove_sound &lt;name&gt;</code></td><td>Delete a saved sound</td></tr>
-  </table>
+    <div class="card table-card">
+      <h3>📚 Sound library</h3>
+      <table class="cmds">
+        <tr><td><code>/upload &lt;name&gt;</code></td><td>Save a sound</td></tr>
+        <tr><td><code>/library</code></td><td>See saved sounds and storage used</td></tr>
+        <tr><td><code>/play &lt;name&gt;</code></td><td>Play a saved sound</td></tr>
+        <tr><td><code>/remove_sound &lt;name&gt;</code></td><td>Delete a saved sound</td></tr>
+      </table>
+    </div>
 
-  <h3>Server settings</h3>
-  <table class="cmds">
-    <tr><td><code>/autoplay</code></td><td>Start playing as soon as files are added</td></tr>
-    <tr><td><code>/autodisconnect</code></td><td>Leave when the queue ends</td></tr>
-    <tr><td><code>/blacklist</code></td><td>Block or unblock someone</td></tr>
-    <tr><td><code>/role_config</code></td><td>Only let certain roles use the bot</td></tr>
-    <tr><td><code>/health</code></td><td>Check if the bot is OK</td></tr>
-  </table>
+    <div class="card table-card">
+      <h3>🔧 Server settings</h3>
+      <table class="cmds">
+        <tr><td><code>/autoplay</code></td><td>Start playing as soon as files are added</td></tr>
+        <tr><td><code>/autodisconnect</code></td><td>Leave when the queue ends</td></tr>
+        <tr><td><code>/blacklist</code></td><td>Block or unblock someone</td></tr>
+        <tr><td><code>/role_config</code></td><td>Only let certain roles use the bot</td></tr>
+        <tr><td><code>/health</code></td><td>Check if the bot is OK</td></tr>
+      </table>
+    </div>
 
-  <div class="note tip"><p><strong>Don't like typing commands?</strong> Once music is playing, there are buttons right under the "now playing" message for pause, skip, shuffle and more. We call it the Player Hub.</p></div>
+    <div class="note tip" style="margin:0;">
+      <p><strong>🎛 Don't like typing commands?</strong> Once music is playing, there are buttons right under the "now playing" message for pause, skip, shuffle and more. We call it the Player Hub.</p>
+    </div>
+
+  </div>
 
   <h2>Common questions</h2>
+  <div class="faq">
+    <details>
+      <summary>The bot isn't responding to my commands</summary>
+      <p>Make sure you're using slash commands (type <code>/</code> to see them). If they don't show up, kick the bot and invite it again. That makes Discord reload the command list.</p>
+    </details>
+    <details>
+      <summary>The bot won't join my voice channel</summary>
+      <p>You have to be in a voice channel first. The bot also needs the "Connect" and "Speak" permissions in that channel, so check your role settings.</p>
+    </details>
+    <details>
+      <summary>My file won't upload</summary>
+      <p>Make sure it's one of these: MP3, WAV, OGG, FLAC, M4A, AAC, MP4, or WEBM. If the queue is full, remove some tracks or use <code>/clear</code> first.</p>
+    </details>
+    <details>
+      <summary>The audio is choppy or keeps cutting out</summary>
+      <p>This is usually a network problem, either on our end or on Discord's voice servers. Try disconnecting and reconnecting. If it keeps happening, Discord might be having issues and it should pass.</p>
+    </details>
+    <details>
+      <summary>The bot left the voice channel by itself</summary>
+      <p>If auto-disconnect is on, the bot leaves when the queue ends. It also leaves after being alone in a channel for 5 minutes, or after 3 hours of nothing happening. Use <code>/autodisconnect false</code> to stop it leaving when the queue ends.</p>
+    </details>
+    <details>
+      <summary>Can I choose who can use the bot?</summary>
+      <p>Yep. Use <code>/role_config add &lt;role&gt;</code> so only people with that role can use it. Use <code>/blacklist add &lt;user&gt;</code> to block one person. Admins can also pick which channels commands work in from the settings panel. Admins can always use the bot no matter what.</p>
+    </details>
+  </div>
 
-  <details>
-    <summary>The bot isn't responding to my commands</summary>
-    <p>Make sure you're using slash commands (type <code>/</code> to see them). If they don't show up, kick the bot and invite it again. That makes Discord reload the command list.</p>
-  </details>
-  <details>
-    <summary>The bot won't join my voice channel</summary>
-    <p>You have to be in a voice channel first. The bot also needs the "Connect" and "Speak" permissions in that channel, so check your role settings.</p>
-  </details>
-  <details>
-    <summary>My file won't upload</summary>
-    <p>Make sure it's one of these: MP3, WAV, OGG, FLAC, M4A, AAC, MP4, or WEBM. If the queue is full, remove some tracks or use <code>/clear</code> first.</p>
-  </details>
-  <details>
-    <summary>The audio is choppy or keeps cutting out</summary>
-    <p>This is usually a network problem, either on our end or on Discord's voice servers. Try disconnecting and reconnecting. If it keeps happening, Discord might be having issues and it should pass.</p>
-  </details>
-  <details>
-    <summary>The bot left the voice channel by itself</summary>
-    <p>If auto-disconnect is on, the bot leaves when the queue ends. It also leaves after being alone in a channel for 5 minutes, or after 3 hours of nothing happening. Use <code>/autodisconnect false</code> to stop it leaving when the queue ends.</p>
-  </details>
-  <details>
-    <summary>Can I choose who can use the bot?</summary>
-    <p>Yep. Use <code>/role_config add &lt;role&gt;</code> so only people with that role can use it. Use <code>/blacklist add &lt;user&gt;</code> to block one person. Admins can also pick which channels commands work in from the settings panel. Admins can always use the bot no matter what.</p>
-  </details>
-
-  <hr>
-  <p>Want to give it a go? <a href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add SporkMP3 to your server</a>. If you get stuck, ask in our <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a>.</p>
+  <div class="band">
+    <div>
+      <h2>Ready to press play? 🎶</h2>
+      <p>It's free, full quality, and takes a few seconds to set up.</p>
+    </div>
+    <div class="btns" style="margin:0;">
+      <a class="btn mp3" href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Add SporkMP3</a>
+      <a class="btn" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
+    </div>
+  </div>
 
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="index.html">Home</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html#mp3">Terms</a><a href="privacy.html#mp3">Privacy</a></span>
+    <nav><a href="index.html">Home</a><a href="sporkalerts.html">SporkAlerts</a><a href="guides.html#mp3">Guide</a><a href="terms.html#mp3">Terms</a><a href="privacy.html#mp3">Privacy</a></nav>
   </div>
 </footer>
 

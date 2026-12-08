@@ -6,13 +6,16 @@
 <title>Guides - SporkBots</title>
 <meta name="description" content="How to use SporkMP3 and SporkAlerts: playing your first song, saving sounds, making schedules, and more.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍴</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dual">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="sporkmp3.html">SporkMP3</a>
@@ -24,16 +27,17 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap narrow">
 
   <h1>How to use the bots</h1>
   <p class="lead">Everything from adding the bot to the more advanced stuff. If you get stuck, ask in the <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a>.</p>
 
-  <div class="jump">Jump to: <a href="#mp3">SporkMP3 guide</a> <a href="#alerts">SporkAlerts guide</a></div>
+  <div class="jump"><a class="btn mp3" href="#mp3">SporkMP3 guide</a><a class="btn alerts" href="#alerts">SporkAlerts guide</a></div>
 
   <!-- ================= SPORKMP3 ================= -->
-  <h2 id="mp3">SporkMP3 guide</h2>
-  <ol>
+  <div class="mp3-part">
+  <div class="section-title"><img class="sticker" src="sporkmp3girl.png" alt=""><h2 id="mp3">SporkMP3 guide</h2></div>
+  <div class="card toc"><ol>
     <li><a href="#mp3-setup">Adding the bot</a></li>
     <li><a href="#mp3-first-play">Playing your first song</a></li>
     <li><a href="#mp3-controls">Pause, skip, volume</a></li>
@@ -41,7 +45,7 @@
     <li><a href="#mp3-queue">The queue</a></li>
     <li><a href="#mp3-library">Saving sounds</a></li>
     <li><a href="#mp3-admin">Settings for admins</a></li>
-  </ol>
+  </ol></div>
 
   <h3 id="mp3-setup">1. Adding the bot</h3>
   <p>Add SporkMP3 from its <a href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">Discord page</a>. Leave the permissions checked when you invite it. It needs <strong>Connect</strong> and <strong>Speak</strong> for voice, and <strong>Send Messages</strong> to post the player.</p>
@@ -109,11 +113,13 @@
 
   <p>Something not covered here? Check the <a href="sporkmp3.html">commands and FAQ</a>, or <a href="https://discord.com/discovery/applications/1318106283760680970" target="_blank" rel="noopener">add SporkMP3</a> and try it out.</p>
 
-  <hr>
+</div>
+
 
   <!-- ================= SPORKALERTS ================= -->
-  <h2 id="alerts">SporkAlerts guide</h2>
-  <ol>
+  <div class="alerts-part">
+  <div class="section-title"><img class="sticker" src="sporkalertsgirl.png" alt=""><h2 id="alerts">SporkAlerts guide</h2></div>
+  <div class="card toc"><ol>
     <li><a href="#al-setup">Adding the bot and setting it up</a></li>
     <li><a href="#al-first">Making a schedule</a></li>
     <li><a href="#al-timing">Repeating posts vs. event reminders</a></li>
@@ -121,7 +127,7 @@
     <li><a href="#al-manage">Managing your schedules</a></li>
     <li><a href="#al-delegate">Letting others help</a></li>
     <li><a href="#al-tips">Tips</a></li>
-  </ol>
+  </ol></div>
 
   <h3 id="al-setup">1. Adding the bot and setting it up</h3>
   <p>Add SporkAlerts from its <a href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Discord page</a>. Leave the permissions checked. It needs <strong>Send Messages</strong>, <strong>Embed Links</strong>, and <strong>Attach Files</strong> to post your stuff.</p>
@@ -203,12 +209,13 @@
 
   <p>Questions? The <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a> is the fastest way to get help. You can also check the <a href="sporkalerts.html">features and FAQ</a>, or <a href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">add SporkAlerts</a>.</p>
 
+</div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></span>
+    <nav><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
   </div>
 </footer>
 

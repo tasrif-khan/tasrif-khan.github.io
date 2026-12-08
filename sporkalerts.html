@@ -9,13 +9,16 @@
 <meta property="og:description" content="Schedule messages and reminders in Discord. Set it up once and it posts on its own.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="alerts">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="sporkmp3.html">SporkMP3</a>
@@ -29,92 +32,113 @@
 
 <main class="wrap">
 
-  <img class="pfp" src="sporkalertsgirl.png" alt="SporkAlerts avatar">
-  <h1>SporkAlerts</h1>
-  <p class="lead">A free Discord bot that posts messages and reminders on a schedule. Set it up once and it posts on its own.</p>
-
-  <div class="btns">
-    <a class="btn alerts" href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add to server</a>
-    <a class="btn plain" href="guides.html#alerts">Read the guide</a>
-    <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
-  </div>
+  <section class="card bot-hero">
+    <img class="sticker big" src="sporkalertsgirl.png" alt="SporkAlerts avatar">
+    <div>
+      <h1>SporkAlerts</h1>
+      <p class="lead">A free Discord bot that posts messages and reminders on a schedule. Set it up once and it posts on its own.</p>
+      <div class="btns">
+        <a class="btn alerts" href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add to server</a>
+        <a class="btn plain" href="guides.html#alerts">Read the guide</a>
+        <a class="btn plain" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
+      </div>
+    </div>
+  </section>
 
   <h2>How it works</h2>
-  <ol>
+  <ol class="steps">
     <li>Add SporkAlerts to your server.</li>
     <li>Run <code>/sched create</code>. A setup menu walks you through picking the channel, time, message, and pings. No weird syntax.</li>
     <li>If you want, let certain roles manage schedules too.</li>
-    <li>Done. Your messages post on their own.</li>
+    <li>Done! Your messages post on their own.</li>
   </ol>
 
   <h2>What it can do</h2>
-  <ul>
-    <li><strong>Repeat forever.</strong> Post every hour, day, week, or any gap you want. For example: a weekly raid reminder or a daily check-in.</li>
-    <li><strong>Or just a few times.</strong> Set a limit and it stops by itself. Good for countdowns, or a giveaway reminder that posts 3 times.</li>
-    <li><strong>More than plain text.</strong> Add images, embeds, and pings for any role or person. You can also add a few versions of a message so repeat posts don't look copy-pasted.</li>
-    <li><strong>Your timezone.</strong> "Every Friday at 7 PM" means 7 PM where your server is.</li>
-    <li><strong>Share the work.</strong> Let certain roles create and manage schedules. Admins can always do everything.</li>
-    <li><strong>Easy to manage.</strong> See all your schedules in one place. Preview, edit, pause, or cancel them, and see when each one posts next.</li>
-    <li><strong>Private.</strong> It can't read your messages. It only saves what you schedule.</li>
-  </ul>
+  <div class="grid two">
+    <div class="card feature"><span class="tag">🔁 Repeat</span><h3>Post forever</h3><p>Every hour, day, week, or any gap you want. Like a weekly raid reminder or a daily check-in.</p></div>
+    <div class="card feature"><span class="tag">🔢 Limited</span><h3>Or just a few times</h3><p>Set a limit and it stops by itself. Good for countdowns, or a giveaway reminder that posts 3 times.</p></div>
+    <div class="card feature"><span class="tag">🖼️ Content</span><h3>More than plain text</h3><p>Add images, embeds, and pings for any role or person. Add a few versions of a message so repeat posts don't look copy-pasted.</p></div>
+    <div class="card feature"><span class="tag">🌍 Timezone</span><h3>Your local time</h3><p>"Every Friday at 7 PM" means 7 PM where your server is.</p></div>
+    <div class="card feature"><span class="tag">🔑 Roles</span><h3>Share the work</h3><p>Let certain roles create and manage schedules. Admins can always do everything.</p></div>
+    <div class="card feature"><span class="tag">📋 Manage</span><h3>Everything in one place</h3><p>Preview, edit, pause, or cancel any schedule, and see when each one posts next.</p></div>
+  </div>
 
   <h2>Permissions it needs</h2>
-  <table>
-    <tr><th>Permission</th><th>Needed?</th><th>Why</th></tr>
-    <tr><td>Send Messages</td><td>Yes</td><td>To post your scheduled messages</td></tr>
-    <tr><td>Embed Links</td><td>Yes</td><td>For embed-style posts</td></tr>
-    <tr><td>Attach Files</td><td>Yes</td><td>To post images</td></tr>
-    <tr><td>Mention All Roles</td><td>Only sometimes</td><td>Only if your schedules ping a role or @here</td></tr>
-  </table>
-  <p>SporkAlerts does <strong>not</strong> use Discord's privileged intents (Message Content, Server Members, Presence). It can't read normal messages in your server.</p>
+  <div class="card table-card">
+    <table>
+      <thead><tr><th>Permission</th><th>Needed?</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Send Messages</td><td class="yes">Yes</td><td>To post your scheduled messages</td></tr>
+        <tr><td>Embed Links</td><td class="yes">Yes</td><td>For embed-style posts</td></tr>
+        <tr><td>Attach Files</td><td class="yes">Yes</td><td>To post images</td></tr>
+        <tr><td>Mention All Roles</td><td class="maybe">Sometimes</td><td>Only if your schedules ping a role or @here</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:16px;">SporkAlerts does <strong>not</strong> use Discord's privileged intents (Message Content, Server Members, Presence). It can't read normal messages in your server.</p>
 
   <h2>What we save</h2>
-  <table>
-    <tr><th>What</th><th>Why</th></tr>
-    <tr><td>Server and channel IDs</td><td>So it knows where to post</td></tr>
-    <tr><td>Your scheduled messages</td><td>The text and images you set up to post</td></tr>
-    <tr><td>Timing settings</td><td>How often it posts, target times, limits, and when it last/next posts</td></tr>
-    <tr><td>Role and user IDs</td><td>Who gets pinged, and who can manage schedules</td></tr>
-    <tr><td>Server timezone</td><td>So posts go out at your local time</td></tr>
-  </table>
-  <p><strong>That's everything.</strong> We don't read your messages, see your member list, track who's online, look at DMs, or run any analytics. When you cancel a schedule, it and its images are deleted right away. More details in the <a href="privacy.html#alerts">privacy policy</a>.</p>
+  <div class="card table-card">
+    <table>
+      <thead><tr><th>What</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Server and channel IDs</td><td>So it knows where to post</td></tr>
+        <tr><td>Your scheduled messages</td><td>The text and images you set up to post</td></tr>
+        <tr><td>Timing settings</td><td>How often it posts, target times, limits, and when it last/next posts</td></tr>
+        <tr><td>Role and user IDs</td><td>Who gets pinged, and who can manage schedules</td></tr>
+        <tr><td>Server timezone</td><td>So posts go out at your local time</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note tip">
+    <p><strong>That's everything.</strong> We don't read your messages, see your member list, track who's online, look at DMs, or run any analytics. When you cancel a schedule, it and its images are deleted right away. More details in the <a href="privacy.html#alerts">privacy policy</a>.</p>
+  </div>
 
   <h2>Common questions</h2>
+  <div class="faq">
+    <details>
+      <summary>Who can make and change schedules?</summary>
+      <p>Server admins, always. Admins can also pick extra roles in <code>/config setup</code>, and anyone with those roles can create, edit, and cancel schedules. Everyone else just sees the messages.</p>
+    </details>
+    <details>
+      <summary>Do I need to learn some special command format?</summary>
+      <p>Nope. Run <code>/sched create</code> and a menu opens with dropdowns and buttons for the channel, time, message, and pings. It shows you a summary before you confirm.</p>
+    </details>
+    <details>
+      <summary>My schedule posts at the wrong time</summary>
+      <p>Check your server's timezone. Schedules follow that, not each person's own time. Set it in <code>/config setup</code> or with <code>/config timezone</code> (it fills in as you type).</p>
+    </details>
+    <details>
+      <summary>Why won't my schedule ping a role?</summary>
+      <p>The bot needs the "Mention All Roles" permission to ping roles that not everyone can mention. Give it that permission in your role settings, or make the role mentionable.</p>
+    </details>
+    <details>
+      <summary>What if the bot is offline when something is supposed to post?</summary>
+      <p>Posts might be late or missed during outages, updates, or Discord problems. Your schedules are saved, so they pick back up after. But if something really can't be missed, have a backup plan.</p>
+    </details>
+    <details>
+      <summary>How do I delete my server's data?</summary>
+      <p>Cancelling a schedule in <code>/sched list</code> deletes it and its images right away. To delete everything, remove the bot from your server and message us in the support server. We'll clear out anything left over.</p>
+    </details>
+  </div>
 
-  <details>
-    <summary>Who can make and change schedules?</summary>
-    <p>Server admins, always. Admins can also pick extra roles in <code>/config setup</code>, and anyone with those roles can create, edit, and cancel schedules. Everyone else just sees the messages.</p>
-  </details>
-  <details>
-    <summary>Do I need to learn some special command format?</summary>
-    <p>Nope. Run <code>/sched create</code> and a menu opens with dropdowns and buttons for the channel, time, message, and pings. It shows you a summary before you confirm.</p>
-  </details>
-  <details>
-    <summary>My schedule posts at the wrong time</summary>
-    <p>Check your server's timezone. Schedules follow that, not each person's own time. Set it in <code>/config setup</code> or with <code>/config timezone</code> (it fills in as you type).</p>
-  </details>
-  <details>
-    <summary>Why won't my schedule ping a role?</summary>
-    <p>The bot needs the "Mention All Roles" permission to ping roles that not everyone can mention. Give it that permission in your role settings, or make the role mentionable.</p>
-  </details>
-  <details>
-    <summary>What if the bot is offline when something is supposed to post?</summary>
-    <p>Posts might be late or missed during outages, updates, or Discord problems. Your schedules are saved, so they pick back up after. But if something really can't be missed, have a backup plan.</p>
-  </details>
-  <details>
-    <summary>How do I delete my server's data?</summary>
-    <p>Cancelling a schedule in <code>/sched list</code> deletes it and its images right away. To delete everything, remove the bot from your server and message us in the support server. We'll clear out anything left over.</p>
-  </details>
-
-  <hr>
-  <p>Want to try it? <a href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add SporkAlerts to your server</a>. It's free, no premium version. Questions? Ask in our <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a>.</p>
+  <div class="band">
+    <div>
+      <h2>Set it up once, done ⏰</h2>
+      <p>Free scheduling, no premium version.</p>
+    </div>
+    <div class="btns" style="margin:0;">
+      <a class="btn alerts" href="https://discord.com/discovery/applications/1357218916027338813" target="_blank" rel="noopener">Add SporkAlerts</a>
+      <a class="btn" href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">Support server</a>
+    </div>
+  </div>
 
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="terms.html#alerts">Terms</a><a href="privacy.html#alerts">Privacy</a></span>
+    <nav><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="guides.html#alerts">Guide</a><a href="terms.html#alerts">Terms</a><a href="privacy.html#alerts">Privacy</a></nav>
   </div>
 </footer>
 

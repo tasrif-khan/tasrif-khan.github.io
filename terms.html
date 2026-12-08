@@ -7,13 +7,16 @@
 <meta name="description" content="Terms of Service for SporkMP3 and SporkAlerts, the free Discord bots by SporkTeam.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍴</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dual">
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">🍴 SporkBots</a>
+    <a class="brand" href="index.html"><i>🍴</i> SporkBots</a>
     <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="sporkmp3.html">SporkMP3</a>
@@ -25,16 +28,17 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap narrow legal">
 
   <h1>Terms of Service</h1>
   <p class="lead">If you use any SporkBots bot, you're agreeing to these terms.</p>
-  <p class="muted small">Last updated: April 26, 2026</p>
+  <span class="date">📅 Last updated: April 26, 2026</span>
 
-  <div class="jump">Jump to: <a href="#mp3">SporkMP3 terms</a> <a href="#alerts">SporkAlerts terms</a></div>
+  <div class="jump"><a class="btn mp3" href="#mp3">SporkMP3 terms</a><a class="btn alerts" href="#alerts">SporkAlerts terms</a></div>
 
   <!-- ================= SPORKMP3 ================= -->
-  <h2 id="mp3">SporkMP3 terms</h2>
+  <div class="mp3-part">
+  <div class="section-title"><img class="sticker" src="sporkmp3girl.png" alt=""><h2 id="mp3">SporkMP3 terms</h2></div>
 
   <h3>1. What SporkMP3 is</h3>
   <p>SporkMP3 is a free Discord bot that plays audio files in voice channels. It comes as-is. We don't promise it'll always be online, available, or working perfectly.</p>
@@ -72,10 +76,12 @@
   <h3>7. Contact</h3>
   <p>For questions or to report abuse, reach us in the <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">SporkMP3 support server</a> or through the bot's Discord Developer Portal listing.</p>
 
-  <hr>
+</div>
+
 
   <!-- ================= SPORKALERTS ================= -->
-  <h2 id="alerts">SporkAlerts terms</h2>
+  <div class="alerts-part">
+  <div class="section-title"><img class="sticker" src="sporkalertsgirl.png" alt=""><h2 id="alerts">SporkAlerts terms</h2></div>
 
   <h3>1. What SporkAlerts is</h3>
   <p>SporkAlerts lets server admins, and people they allow, schedule repeating messages and event reminders in Discord servers. These messages can include text, images, and pings for users or roles.</p>
@@ -112,12 +118,13 @@
   <h3>8. Contact</h3>
   <p>For questions, to report abuse, or to ask us to stop serving your server, reach us in the <a href="https://discord.gg/kvrT4SsuG4" target="_blank" rel="noopener">support server</a> or through the bot's Discord Developer Portal listing.</p>
 
+</div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 SporkTeam</span>
-    <span><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="privacy.html">Privacy</a></span>
+    <nav><a href="index.html">Home</a><a href="sporkmp3.html">SporkMP3</a><a href="sporkalerts.html">SporkAlerts</a><a href="privacy.html">Privacy</a></nav>
   </div>
 </footer>
 
